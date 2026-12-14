@@ -2,78 +2,74 @@
 
 🎓 **B.Tech in Computer and Data Science**
 
-🤖 **AI/ML Engineer | Data Scientist | Data Analyst**
+🤖 **AI Engineer | Machine Learning Engineer | Data Scientist**
 
-Passionate about building **AI-powered applications**, **Large Language Model (LLM) solutions**, **Agentic AI systems**, and **Machine Learning models** that solve real-world problems through intelligent automation and data-driven decision making.
+Passionate about building **AI-powered applications, Large Language Model (LLM) solutions, Agentic AI systems, and Machine Learning models** that solve real-world problems through intelligent automation and data-driven decision-making.
 
 ---
 
 # 🚀 About Me
 
-* 🤖 Passionate about **Artificial Intelligence, Machine Learning, Generative AI, and Data Science**
-* 🧠 Building intelligent applications using **LLMs, Retrieval-Augmented Generation (RAG), LangChain, and LangGraph**
-* 📊 Strong foundation in **Machine Learning, NLP, Data Analytics, and Business Intelligence**
-* ⚡ Experienced with **Python, SQL, FastAPI, Streamlit, and AI application development**
-* 🌱 Continuously exploring **Agentic AI, Multi-Agent Systems, and AI-powered automation**
+- 🤖 Passionate about Artificial Intelligence, Machine Learning, Generative AI, and Data Science.
+- 🧠 Building intelligent applications using LLMs, RAG, LangChain, and LangGraph.
+- 📊 Strong foundation in Machine Learning, NLP, Data Analytics, and Business Intelligence.
+- ⚡ Experienced with Python, SQL, FastAPI, Streamlit, and AI application development.
+- 🔍 Exploring Computer Vision, Biomedical AI, and Knowledge Graphs.
+- 🌱 Continuously learning about Agentic AI, Multi-Agent Systems, and AI-powered automation.
 
 ---
 
 # 💼 Internships
 
-## 🤖 AI/ML Engineering Intern | Cosmiron AI
+## 🤖 AI Engineer | gyainiAI
 
-* Developed AI-powered applications using Python, Machine Learning, and Large Language Models (LLMs).
-* Built intelligent automation workflows and NLP-based solutions for real-world use cases.
-* Worked with LangChain, FastAPI, and modern AI frameworks to develop scalable AI applications.
-* Gained hands-on experience in Generative AI, prompt engineering, and AI solution development.
+- Working in the field of Artificial Intelligence and AI-powered application development.
+- Exploring practical applications of AI and intelligent automation.
+- Developing skills in building and integrating AI-driven solutions.
 
----
+## 🧬 AI Drug Discovery Intern | PSPM Technologies
 
-## 📊 Data Science Intern | EvoAstra Ventures
-
-* Performed data preprocessing, exploratory data analysis (EDA), and feature engineering on real-world datasets.
-* Built and evaluated Machine Learning models for predictive analytics and business insights.
-* Created interactive dashboards and visualizations to communicate data-driven findings.
-* Worked with Python, Pandas, NumPy, Scikit-learn, SQL, and data visualization libraries to solve analytical problems.
+- Worked on a Biomedical Data Translator task focused on connecting disease-related information with biological evidence.
+- Explored the **Disease → Gene → Protein → Target → Evidence → Prioritisation** workflow.
+- Worked with biomedical data and Open Targets GraphQL to investigate disease-gene associations and potential therapeutic targets.
+- Explored how AI and data-driven approaches can support early-stage drug discovery research.
 
 ---
 
 # 🚀 Featured Projects
 
-## 🩺 Medical Document Q&A AI Agent (RAG)
+## 📄 Resumo – AI-Powered Resume Builder
 
-Developed an intelligent Retrieval-Augmented Generation (RAG) application capable of answering medical questions from uploaded documents using semantic search and Large Language Models.
+Developed an AI-powered resume-building application designed to help users create professional, structured, and tailored resumes with less manual effort.
 
 ### Highlights
-
-* 📄 PDF Document Processing
-* 🔍 Semantic Search
-* 🧠 Context-Aware Question Answering
-* 📚 ChromaDB Vector Database
-* 🤖 LangChain + LLM Integration
+- 📝 AI-assisted resume creation
+- 🎯 Resume content generation and improvement
+- 💼 Professional resume formatting
+- ⚡ Simplified resume-building workflow
+- 🤖 AI-powered assistance for presenting skills and experience
 
 **Tech Stack**
 
-`Python` • `LangChain` • `ChromaDB` • `Hugging Face` • `Streamlit`
+`Python` • `Generative AI` • `LLMs` • `AI Integration` • `Web Development`
 
 ---
 
-## 😊 Amazon Reviews Sentiment Analysis
+## 🐾 AI – Automated Content Workflow
 
-Built an end-to-end Machine Learning application to classify Amazon product reviews into positive and negative sentiments using Natural Language Processing techniques.
+Developed an automated content workflow for RPRC Animal Intelligence using Google Apps Script, Google Sheets, Google Drive, and Gemini-based image analysis.
 
 ### Highlights
-
-* 🧹 Data Cleaning & NLP Preprocessing
-* 📊 TF-IDF Vectorization
-* 🤖 Logistic Regression Model
-* 💾 Model Serialization
-* 🌐 Interactive Streamlit Application
-* 📂 Bulk CSV Prediction
+- ⚙️ Automated content-processing workflow
+- 🧠 Gemini-powered image analysis
+- 🐾 Six-species validation workflow
+- 📊 Google Sheets-based data management
+- ☁️ Google Drive integration for image and file handling
+- 🔄 Automated processing and workflow management
 
 **Tech Stack**
 
-`Python` • `Scikit-learn` • `Pandas` • `NLTK` • `Streamlit`
+`Google Apps Script` • `Google Sheets` • `Google Drive` • `Gemini AI` • `JavaScript` • `AI Automation`
 
 ---
 
@@ -81,95 +77,91 @@ Built an end-to-end Machine Learning application to classify Amazon product revi
 
 ### 💻 Programming Languages
 
-* Python
-* SQL
-* JavaScript
-* R
+- Python
+- SQL
+- JavaScript
+- R
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
-* Machine Learning
-* Deep Learning
-* Large Language Models (LLMs)
-* Generative AI
-* Retrieval-Augmented Generation (RAG)
-* LangChain
-* LangGraph
-* Prompt Engineering
-* Hugging Face Transformers
-* Natural Language Processing (NLP)
+- Machine Learning
+- Deep Learning
+- Large Language Models (LLMs)
+- Generative AI
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- LangGraph
+- Prompt Engineering
+- Hugging Face Transformers
+- Natural Language Processing (NLP)
+- Computer Vision
 
 ### 📊 Data Science & Analytics
 
-* Pandas
-* NumPy
-* Scikit-learn
-* TensorFlow
-* PyTorch
-* Matplotlib
-* Seaborn
-* Power BI
-* Tableau
-* Microsoft Excel
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- Matplotlib
+- Seaborn
+- Power BI
+- Tableau
+- Microsoft Excel
 
 ### ⚙️ Frameworks & Tools
 
-* FastAPI
-* Streamlit
-* Git
-* GitHub
-* VS Code
-* Jupyter Notebook
-* MySQL
-* Vercel
+- FastAPI
+- Streamlit
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- MySQL
+- Vercel
+- ChromaDB
+- Google Apps Script
 
 ---
 
 # 🏆 Certifications
 
-* 🥇 GenAI Powered Data Analytics — Tata
-* 🥇 Deloitte Data Analytics Job Simulation — Forage
-* 🥇 Data Science & Machine Learning Internship
-* 🥇 HTML, CSS & JavaScript for Web Developers — Coursera
+- 🥇 GenAI Powered Data Analytics — Tata
+- 🥇 Deloitte Data Analytics Job Simulation — Forage
+- 🥇 Data Science & Machine Learning Internship
+- 🥇 HTML, CSS & JavaScript for Web Developers — Coursera
 
 ---
 
 # 🌱 Currently Exploring
 
-* Agentic AI
-* Multi-Agent Systems
-* Biomedical AI
-* AI Search Agents
-* Knowledge Graphs
-* AI Workflow Automation
-* Advanced Prompt Engineering
-* AI System Design
+- Agentic AI
+- Multi-Agent Systems
+- Biomedical AI
+- AI Search Agents
+- Knowledge Graphs
+- AI Workflow Automation
+- Advanced Prompt Engineering
+- AI System Design
 
 ---
 
 # 📫 Connect With Me
 
-💼 **LinkedIn**
-https://linkedin.com/in/pranav-sangichetty
-
-🌐 **Portfolio**
-https://portfolio-pranav.vercel.app
-
-💻 **GitHub**
-https://github.com/Pranavsangichetty
-
-📧 **Email**
-[sangichettypranav@gmail.com](mailto:sangichettypranav@gmail.com)
+- 💼 **LinkedIn:** [pranav-sangichetty](https://linkedin.com/in/pranav-sangichetty)
+- 🌐 **Portfolio:** [portfolio-pranav.vercel.app](https://portfolio-pranav.vercel.app)
+- 💻 **GitHub:** [Pranavsangichetty](https://github.com/Pranavsangichetty)
+- 📧 **Email:** [sangichettypranav@gmail.com](mailto:sangichettypranav@gmail.com)
 
 ---
 
 # 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pranavsangichetty\&show_icons=true\&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pranavsangichetty&show_icons=true&theme=tokyonight)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Pranavsangichetty\&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Pranavsangichetty&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavsangichetty\&layout=compact\&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavsangichetty&layout=compact&theme=tokyonight)
 
 ---
 
