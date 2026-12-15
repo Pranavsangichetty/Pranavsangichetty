@@ -19,7 +19,7 @@ Passionate about building **AI-powered applications, Large Language Model (LLM) 
 
 ---
 
-# 💼 Internships
+# 💼 Work Experience 
 
 ## 🤖 AI Engineer | gyainiAI
 
